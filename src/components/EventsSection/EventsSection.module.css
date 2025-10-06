@@ -1,0 +1,29 @@
+.eventsSection {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  margin-top: 60px;
+  font-family: "Raleway", sans-serif;
+  color: #1a1a1a;
+  align-items: start;
+  justify-content: center;
+}
+@media screen and (max-width: 1440px) and (min-width: 1024px) {
+  .eventsSection {
+    gap: 40px;
+  }
+}
+@media screen and (min-width: 641px) and (max-width: 1025px) {
+  .eventsSection {
+    grid-template-columns: repeat(2, 1fr);
+    margin-top: 40px;
+    gap: 40px;
+  }
+}
+@media screen and (max-width: 640px) {
+  .eventsSection {
+    grid-template-columns: repeat(1, 1fr);
+    margin-top: 40px;
+    gap: 40px;
+  }
+}

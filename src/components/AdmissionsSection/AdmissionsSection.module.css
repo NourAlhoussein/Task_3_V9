@@ -1,0 +1,28 @@
+.AdmissionsSection {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: center;
+  justify-content: space-between;
+  row-gap: 220px;
+  column-gap: 50px;
+  margin: 200px auto auto auto;
+}
+@media screen and (max-width: 1440px) and (min-width: 1024px) {
+  .AdmissionsSection {
+    column-gap: 40px;
+  }
+}
+@media screen and (min-width: 641px) and (max-width: 1025px) {
+  .AdmissionsSection {
+    column-gap: 40px;
+    row-gap: 160px;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media screen and (max-width: 640px) {
+  .AdmissionsSection {
+    grid-template-columns: repeat(1, 1fr);
+    column-gap: 10px;
+    row-gap: 160px;
+  }
+}

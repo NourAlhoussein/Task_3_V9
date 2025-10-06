@@ -1,0 +1,21 @@
+.MembersSection {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  margin: 60px auto auto auto;
+}
+
+@media screen and (max-width: 1240px) and (min-width: 1025px) {
+}
+@media screen and (min-width: 641px) and (max-width: 1024px) {
+
+}
+@media screen and (max-width: 640px) {
+  .MembersSection {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 40px;
+  }
+}

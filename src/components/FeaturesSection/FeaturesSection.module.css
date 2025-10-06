@@ -1,0 +1,23 @@
+.FeaturesSection {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px;
+  margin: 60px auto auto auto;
+  font-family: "Raleway", sans-serif;
+  color: #1a1a1a;
+  align-items: center !important;
+  justify-content: center;
+}
+@media screen and (min-width: 641px) and (max-width: 1024px) {
+  .FeaturesSection {
+    margin-top: 40px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+}
+@media screen and (max-width: 640px) {
+  .FeaturesSection {
+    grid-template-columns: repeat(1, 1fr);
+    margin-top: 40px;
+  }
+}
