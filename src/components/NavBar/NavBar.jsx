@@ -28,7 +28,7 @@ function NavBar() {
         <div>
           <img
             className={styles.LogoPhoto}
-            src="/Task_3/assets/images/logo.png"
+            src="/Task_3_V9/assets/images/logo.png"
             alt="logo"
           />
         </div>

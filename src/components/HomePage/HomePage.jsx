@@ -6,7 +6,7 @@ function HomePage() {
   return (
     <div className={styles.HomePage}>
       <div className={styles.HomePhoto}>
-        <img className={styles.Photo} src="/Task_3/assets/images/Image Container.png" alt="Home Page" />
+        <img className={styles.Photo} src="/Task_3_V9/assets/images/Image Container.png" alt="Home Page" />
       </div>
       <div className={styles.HomeContent}>
         <div className={styles.HelloText}>

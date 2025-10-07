@@ -11,7 +11,7 @@
 @media screen and (min-width: 1024px) and (max-width: 1440px) {
   .supportsSection {
     margin-top: 40px;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 40px;
     margin-top: 40px;
   }

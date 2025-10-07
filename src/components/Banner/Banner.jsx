@@ -12,22 +12,22 @@ function GrabSeat() {
         <AiOutlineArrowRight className={styles.BannerArrow} />
         <img
           className={styles.imageOne}
-          src="/Task_3/assets/images/Abstract Design.png"
+          src="/Task_3_V9/assets/images/Abstract Design.png"
           alt=""
         />
         <img
           className={styles.imageTwo}
-          src="/Task_3/assets/images/Abstract Design2.png"
+          src="/Task_3_V9/assets/images/Abstract Design2.png"
           alt=""
         />
         <img
           className={styles.imageThree}
-          src="/Task_3/assets/images/Group.png"
+          src="/Task_3_V9/assets/images/Group.png"
           alt=""
         />
         <img
           className={styles.imageFour}
-          src="/Task_3/assets/images/Group (1).png"
+          src="/Task_3_V9/assets/images/Group (1).png"
           alt=""
         />
       </div>
